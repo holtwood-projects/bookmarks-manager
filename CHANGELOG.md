@@ -15,7 +15,7 @@
 
 ### Changed
 
-- 安全：升级 React Router 7、ECharts 6、Vite 6.4.6、Vitest 4.1.12、vite-plugin-pwa 2 与 ESLint 9 flat config；Workbox 的 `glob` 限定 override 到已修复版本，npm audit 当前为 0。
+- 安全：升级 React Router 7、ECharts 6、Vite 6.4.6、Vitest 4.1.12、vite-plugin-pwa 2、TypeScript 5.9 与 ESLint 9 flat config；Workbox 的 `glob` 限定 override 到已修复版本，npm audit 当前为 0。
 - CI 增加 `pull_request` 触发（部署仍只在 push main 执行），PR 阶段即可跑类型检查、lint 与测试
 - `validate` 改用 `test:coverage`，使 `vite.config.ts` 中已有的覆盖率阈值真正生效
 - 取消归档状态，恢复主动维护
