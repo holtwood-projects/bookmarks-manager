@@ -94,7 +94,6 @@ export function VirtualList<T>({
         cancelAnimationFrame(rafId)
       }
     }
-    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [])
 
   return (

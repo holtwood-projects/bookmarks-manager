@@ -103,7 +103,6 @@ describe('App routing after closure hardening', () => {
     render(
       <MemoryRouter
         initialEntries={['/app/upload']}
-        future={{ v7_startTransition: true, v7_relativeSplatPath: true }}
       >
         <App />
       </MemoryRouter>
@@ -118,7 +117,6 @@ describe('App routing after closure hardening', () => {
     render(
       <MemoryRouter
         initialEntries={['/app/cleanup']}
-        future={{ v7_startTransition: true, v7_relativeSplatPath: true }}
       >
         <App />
         <LocationDisplay />
@@ -132,7 +130,6 @@ describe('App routing after closure hardening', () => {
     render(
       <MemoryRouter
         initialEntries={['/app/upload']}
-        future={{ v7_startTransition: true, v7_relativeSplatPath: true }}
       >
         <App />
       </MemoryRouter>

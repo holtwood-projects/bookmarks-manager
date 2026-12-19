@@ -29,7 +29,7 @@ export default function Search() {
   const { search, deleteBookmarks, mergedItems, needsMerge } = useBookmarksStore()
   const [query, setQuery] = useState('')
   const [results, setResults] = useState<SearchResultItem[]>([])
-  const searchTimeoutRef = useRef<NodeJS.Timeout | null>(null)
+  const searchTimeoutRef = useRef<ReturnType<typeof setTimeout> | null>(null)
 
   const [domain, setDomain] = useState('')
   const [rootFolder, setRootFolder] = useState('')
